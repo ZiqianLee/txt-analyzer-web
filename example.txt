@@ -1,0 +1,4 @@
+Hello world. This is a sample text file for testing the analyzer.
+The purpose of this file is to provide repeated words so the analyzer
+can report totals and high-frequency words. Hello world! Testing, testing.
+The quick brown fox jumps over the lazy dog. Hello world.
