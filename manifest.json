@@ -1,0 +1,9 @@
+{
+  "name": "TXT Analyzer (Web)",
+  "short_name": "TXT Analyzer",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "description": "Analyze TXT files in the browser (offline-capable)",
+  "icons": []
+}
